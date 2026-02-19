@@ -42,4 +42,4 @@ print("Operadores Lógicos")
 print(f"{num3} > {num4} and {num3} == {num4} = {num3 > num4 and num3 ==num4}")
 print(f"{num3} > {num4} or {num3} == {num4} = {num3 > num4 or num3 ==num4}")
 print(f"{num3} > {num4} and not {num3} == {num4} = {num3 > num4 and not num3 ==num4}")
-
+print(("esse programa foi desenvolvido por Clarice"))
